@@ -1,16 +1,21 @@
-[![arckhe-eai-guia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-eai-guia/)
-
 # arckhe-eai-guia — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-eai-guia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-eai-guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-eai-guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-eai-guia/](https://linnoff88-dev.github.io/arckhe-eai-guia/)
 
-## Navegação
+## O que há neste repositório
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-eai-guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-eai-guia)
+- `index.html`
+
+## Na mesma família (N13)
+
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-eai-guia](https://github.com/linnoff88-dev/arckhe-eai-guia)
+ARCKHÉ AI · [arckhe-eai-guia](https://github.com/linnoff88-dev/arckhe-eai-guia)
